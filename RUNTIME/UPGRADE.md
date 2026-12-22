@@ -1,0 +1,2 @@
+# v0.1.1 provisional local patch
+Offline heuristic routing for unambiguous requests, optional explicit trigger, candidate isolation by deep copy, validated judge index, revision continuity, recheck veto, CLI synthetic failure exit code. No live model or real release. Ambiguous/multidomain routing blocks; LIGHT, T10 integration, structured defect resolution and full repository regression remain incomplete. Apply only to the v0.1 feature branch after reviewing differences. No GitHub write was performed in this session.
